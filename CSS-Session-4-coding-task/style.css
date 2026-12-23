@@ -1,0 +1,76 @@
+body {
+            background-color: #f0f2f5;
+            font-family: system-ui, -apple-system, sans-serif;
+            display: grid;
+            align-content: center;
+            justify-content: center;
+            min-block-size: 100vh;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* حاوية الشبكة الرئيسية */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            
+            gap: 25px;
+        }
+
+        /* تنسيق الكرت الأساسي */
+        .card {
+            display: grid;
+            padding: 30px;
+            border-top: 5px solid #ff5722; 
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            align-content: start;
+            gap: 15px;
+        }
+
+        /* أنواع الكروت */
+        .card-light {
+            background-color: #ffffff;
+            color: #333;
+        }
+
+        .card-dark {
+            background-color: #1a1a1a;
+            color: #ffffff;
+            border-top-color: #ff5722;
+        }
+
+        /* توزيع العناصر باستخدام Grid Span */
+        .col-2 { grid-column: span 2; }
+        .col-1 { grid-column: span 1; }
+        .row-2 { grid-row: span 2; }
+        .row-3 { grid-row: span 3; }
+
+        /* النصوص */
+        .name {
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        .role {
+            font-size: 0.85rem;
+            color: #888;
+        }
+        .highlight {
+            font-weight: 600;
+            line-height: 1.4;
+        }
+        .content {
+            font-size: 0.9rem;
+            line-height: 1.6;
+            color: #666;
+        }
+        .card-dark .content {
+            color: #ccc;
+        }
+
+        /* أيقونة الاقتباس التجميلية */
+        .quote-icon {
+            justify-self: end;
+            font-size: 3rem;
+            opacity: 0.1;
+            line-height: 0;
+        }
